@@ -1,0 +1,917 @@
+```
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aleksandr German's professional portfolio, featuring experience in finance, data analytics, business strategy, and workforce planning.">
+    <title>Aleksandr German | Professional Portfolio</title>
+
+    <style>
+        :root {
+            --primary: #172b42;
+            --secondary: #426780;
+            --accent: #dce8ef;
+            --background: #f5f7fa;
+            --white: #ffffff;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #5686a5;
+            outline-offset: 5px;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: var(--primary);
+            padding: 20px 6%;
+            border-bottom: 1px solid #ffffff20;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            color: var(--white);
+            font-size: 21px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .nav-links a {
+            color: #dce8ef;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        /* Header */
+
+        header {
+            background: linear-gradient(125deg, #172b42, #34566e);
+            color: var(--white);
+            padding: 85px 6%;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .eyebrow {
+            color: #b9d2e3;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 5vw, 58px);
+            line-height: 1.2;
+            letter-spacing: -1.5px;
+            margin-bottom: 18px;
+        }
+
+        .headline {
+            font-size: 19px;
+            color: #dce8ef;
+            margin-bottom: 30px;
+        }
+
+        .profile-photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 5px solid #ffffff35;
+            box-shadow: 0 12px 35px #00000025;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: var(--white);
+            color: var(--primary);
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .button:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        /* Main layout */
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 25px;
+        }
+
+        section {
+            margin-bottom: 65px;
+            scroll-margin-top: 25px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 29px;
+            letter-spacing: -0.5px;
+            margin-bottom: 25px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 42px;
+            height: 3px;
+            background: var(--secondary);
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+
+        h3 {
+            color: var(--primary);
+            font-size: 20px;
+            line-height: 1.4;
+        }
+
+        .about-text {
+            max-width: 950px;
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        /* Experience */
+
+        .category-heading {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--muted);
+            font-weight: 700;
+            margin: 30px 0 18px;
+        }
+
+        .experience-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 9px;
+            padding: 27px;
+            margin-bottom: 18px;
+            box-shadow: 0 3px 12px #172b4205;
+        }
+
+        .card-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 5px;
+        }
+
+        .date {
+            color: var(--muted);
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .role {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .location {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        li::marker {
+            color: var(--secondary);
+        }
+
+        /* Education */
+
+        .education-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 30px;
+        }
+
+        .college {
+            color: var(--muted);
+            margin: 5px 0 18px;
+        }
+
+        .degree {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .education-details {
+            margin-top: 18px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .education-badge {
+            background: var(--background);
+            border: 1px solid var(--border);
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .coursework {
+            margin-top: 20px;
+            font-size: 15px;
+        }
+
+        /* Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .skill-group {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 24px;
+        }
+
+        .skill-group h3 {
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 7px 13px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 30px;
+            min-height: 190px;
+            transition: transform 0.2s, box-shadow 0.2s,
+                        border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px #172b4212;
+            border-color: var(--secondary);
+        }
+
+        .project-number {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .project-card h3 {
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            margin-top: auto;
+            color: var(--secondary);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Contact */
+
+        .contact-card {
+            background: var(--primary);
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact-card a {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--white);
+            font-size: 16px;
+            font-weight: 500;
+            overflow-wrap: anywhere;
+        }
+
+        .linkedin-icon {
+            background: #ffffff20;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .contact-card a:hover {
+            color: #b9d2e3;
+        }
+
+        #contact {
+            margin-bottom: 0;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 25px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* Mobile responsiveness */
+
+        @media (max-width: 700px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 12px 18px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            header {
+                padding: 50px 22px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 28px;
+            }
+
+            .profile-photo {
+                width: 165px;
+                height: 165px;
+            }
+
+            .headline {
+                font-size: 16px;
+            }
+
+            main {
+                padding: 40px 18px;
+            }
+
+            section {
+                margin-bottom: 45px;
+            }
+
+            h2 {
+                font-size: 25px;
+            }
+
+            .card-heading {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .experience-card,
+            .education-card,
+            .skill-group,
+            .project-card {
+                padding: 21px;
+            }
+
+            .skills-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .date {
+                white-space: normal;
+            }
+
+            .contact-card {
+                padding: 28px 15px;
+            }
+
+            .contact-card a {
+                font-size: 13px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav aria-label="Main navigation">
+        <div class="nav-container">
+            <a class="logo" href="#">AG</a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Professional Portfolio</p>
+
+                <h1>Aleksandr German</h1>
+
+                <p class="headline">
+                    Finance &amp; Fintech Student | Aspiring Data Analyst
+                </p>
+
+                <a class="button" href="#projects">
+                    Explore My Projects &rarr;
+                </a>
+            </div>
+
+            <img
+                class="profile-photo"
+                src="https://github.com/user-attachments/assets/73e8a9e6-7039-4590-aa5b-43ba8f69bf18"
+                alt="Professional portrait of Aleksandr German"
+            >
+        </div>
+    </header>
+
+    <main>
+
+        <!-- About Me -->
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p class="about-text">
+                I am a Finance student at the University of Delaware
+                with a minor in Fintech and experience in data analysis,
+                financial modeling, and business operations.
+                My experience includes developing workforce staffing
+                models, analyzing banking performance metrics, and
+                managing financial and operational data using Excel.
+                I am interested in applying Python, Power BI, and
+                analytical tools to support data-driven business
+                decisions.
+            </p>
+        </section>
+
+        <!-- Experience -->
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <p class="category-heading">Professional Experience</p>
+
+            <article class="experience-card">
+                <div class="card-heading">
+                    <h3>WSFS Bank</h3>
+                    <span class="date">
+                        June 2026 – August 2026
+                    </span>
+                </div>
+
+                <p class="role">Retail Delivery Intern</p>
+                <p class="location">Wilmington, DE</p>
+
+                <ul>
+                    <li>
+                        Developed a staffing model for a 500+ employee
+                        branch network using transaction volume, referral
+                        activity, and year-to-date performance metrics.
+                    </li>
+
+                    <li>
+                        Collaborated with regional leadership and
+                        executive management to analyze multi-year
+                        branch, FTE, and banking trend data, identify
+                        staffing opportunities, and support workforce
+                        planning decisions.
+                    </li>
+
+                    <li>
+                        Contributed to the Bank at Work program,
+                        supporting customer acquisition, relationship
+                        growth, employee engagement, and deposit
+                        generation through employer partnerships.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="experience-card">
+                <div class="card-heading">
+                    <h3>Kitchen Provider</h3>
+                    <span class="date">
+                        April 2023 – June 2025
+                    </span>
+                </div>
+
+                <p class="role">
+                    Employee / Client Relation Specialist / Marketing
+                </p>
+
+                <p class="location">Wilmington, DE</p>
+
+                <ul>
+                    <li>
+                        Established a personal client base through
+                        relationship-building and reliable follow-up,
+                        generating over $150,000 in additional revenue.
+                    </li>
+
+                    <li>
+                        Managed client consultations, project timelines,
+                        and budget oversight.
+                    </li>
+
+                    <li>
+                        Coordinated service partners and maintained
+                        project schedules to meet specified deadlines.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="experience-card">
+                <div class="card-heading">
+                    <h3>G Master LLC</h3>
+                    <span class="date">
+                        January 2020 – Present
+                    </span>
+                </div>
+
+                <p class="role">
+                    Employee / Client Relation Specialist / Estimator
+                </p>
+
+                <p class="location">Newark, DE</p>
+
+                <ul>
+                    <li>
+                        Coordinate subcontractor scheduling and client
+                        relationships to support efficient project
+                        execution.
+                    </li>
+
+                    <li>
+                        Manage estimating, quotations, and cost tracking
+                        in Excel to improve workflow efficiency.
+                    </li>
+
+                    <li>
+                        Lead project management and operational
+                        coordination to ensure timely, high-quality
+                        service delivery.
+                    </li>
+                </ul>
+            </article>
+
+            <p class="category-heading">
+                Leadership &amp; Campus Involvement
+            </p>
+
+            <article class="experience-card">
+                <div class="card-heading">
+                    <h3>Blue Hen Economics Club</h3>
+                    <span class="date">
+                        January 2025 – Present
+                    </span>
+                </div>
+
+                <p class="role">Vice President</p>
+                <p class="location">Newark, DE</p>
+
+                <ul>
+                    <li>
+                        Lead professional development and networking
+                        initiatives for economics and finance students.
+                    </li>
+
+                    <li>
+                        Manage organizational budgeting and financial
+                        tracking using Excel to improve efficiency
+                        and resource utilization.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="experience-card">
+                <div class="card-heading">
+                    <h3>Artificial Intelligence Venture Club</h3>
+                    <span class="date">
+                        January 2026 – Present
+                    </span>
+                </div>
+
+                <p class="role">Secretary</p>
+                <p class="location">Newark, DE</p>
+
+                <ul>
+                    <li>
+                        Drive AI strategy and entrepreneurship using
+                        generative AI, large language models, automation,
+                        and emerging technologies to build scalable
+                        business solutions.
+                    </li>
+
+                    <li>
+                        Collaborate on AI product development, market
+                        research, business model innovation,
+                        commercialization, and go-to-market strategy.
+                    </li>
+
+                    <li>
+                        Evaluate AI ventures based on product-market fit,
+                        scalability, competitive advantage, revenue
+                        potential, and customer value.
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Education -->
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <article class="education-card">
+                <div class="card-heading">
+                    <h3>University of Delaware</h3>
+                    <span class="date">
+                        Expected Graduation: May 2027
+                    </span>
+                </div>
+
+                <p class="college">
+                    Alfred Lerner College of Business and Economics
+                    &bull; Newark, DE
+                </p>
+
+                <p class="degree">Bachelor of Science in Finance</p>
+                <p>Minor in Fintech</p>
+
+                <div class="education-details">
+                    <span class="education-badge">
+                        <strong>GPA:</strong> 3.42
+                    </span>
+
+                    <span class="education-badge">
+                        <strong>Dean's List:</strong> Fall 2024
+                    </span>
+                </div>
+
+                <p class="coursework">
+                    <strong>Relevant Coursework:</strong>
+                    Corporate Finance, Financial Modeling, Investments,
+                    Financial Markets, Statistics, and Data Analytics.
+                </p>
+            </article>
+        </section>
+
+        <!-- Skills -->
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Data Analytics &amp; Technology</h3>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Power BI</span>
+                        <span class="tag">Power Query</span>
+                        <span class="tag">Microsoft Excel</span>
+                        <span class="tag">Pivot Tables</span>
+                        <span class="tag">Data Analytics</span>
+                        <span class="tag">Statistics</span>
+                        <span class="tag">Generative AI</span>
+                        <span class="tag">LLMs</span>
+                        <span class="tag">Automation</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Finance &amp; Business</h3>
+
+                    <div class="tags">
+                        <span class="tag">Financial Modeling</span>
+                        <span class="tag">Corporate Finance</span>
+                        <span class="tag">Financial Markets</span>
+                        <span class="tag">Investments</span>
+                        <span class="tag">Budgeting</span>
+                        <span class="tag">Cost Tracking</span>
+                        <span class="tag">Workforce Planning</span>
+                        <span class="tag">Market Research</span>
+                        <span class="tag">Project Management</span>
+                        <span class="tag">Client Relations</span>
+                        <span class="tag">Business Strategy</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Microsoft &amp; Adobe Software</h3>
+
+                    <div class="tags">
+                        <span class="tag">Microsoft Word</span>
+                        <span class="tag">Microsoft PowerPoint</span>
+                        <span class="tag">Adobe Acrobat</span>
+                        <span class="tag">Adobe Premiere Pro</span>
+                        <span class="tag">Adobe Photoshop</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Languages</h3>
+
+                    <div class="tags">
+                        <span class="tag">English — Fluent</span>
+                        <span class="tag">Russian — Fluent</span>
+                        <span class="tag">Ukrainian — Fluent</span>
+                        <span class="tag">
+                            Spanish — Low-Intermediate
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- My Projects -->
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="projects-grid">
+
+                <a class="project-card" href="projects/project-1.html">
+                    <span class="project-number">PROJECT 01</span>
+
+                    <h3>My first project</h3>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+                </a>
+
+                <a class="project-card" href="projects/project-2.html">
+                    <span class="project-number">PROJECT 02</span>
+
+                    <h3>My second project</h3>
+
+                    <span class="project-link">
+                        View Project &rarr;
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <div class="contact-card">
+                <a
+                    href="https://www.linkedin.com/in/aleksgerman"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Connect with Aleksandr German on LinkedIn"
+                >
+                    <span class="linkedin-icon" aria-hidden="true">
+                        in
+                    </span>
+
+                    linkedin.com/in/aleksgerman &rarr;
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Aleksandr German | Professional Portfolio
+    </footer>
+
+</body>
+</html>
+
+```
