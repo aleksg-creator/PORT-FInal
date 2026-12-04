@@ -26,7 +26,9 @@ I am a senior at the University of Delaware studying finance and fintech. One da
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
 
+   
 ## Contact
 
 - LinkedIn: www.linkedin.com/in/aleksgerman
